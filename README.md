@@ -30,7 +30,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 *   **<img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR128.png" height="20" alt="Lab" />[HexRootFuzz](https://github.com/Jaypsmall/HexRootFuzz)**: Módulo de fuzzing y pruebas de estrés para análisis de seguridad y vulnerabilidades en entornos Android.
 
-*   **[HexColor-Pro](https://github.com/Jaypsmall/HexColor-Pro)**: Aplicación multiplataforma profesional con paleta de colores para desarrolladores y diseñadores (captura de cámara, armonías e HSL).
+*   **<img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" width="20" alt="HexColorPro">[HexColor-Pro](https://github.com/Jaypsmall/HexColor-Pro)**: Aplicación multiplataforma profesional con paleta de colores para desarrolladores y diseñadores (captura de cámara, armonías e HSL).
 
 *   **[HexColor](https://github.com/Jaypsmall/HexColor)**: Herramienta de paleta de colores optimizada para entornos Android con renderizado nativo.
 
