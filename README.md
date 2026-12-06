@@ -24,7 +24,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 # 📌 Repositorios Destacados
 
-*   **[DemoniTalk-Pro](https://github.com/Jaypsmall/DemoniTalk-Pro)**: Versión avanzada optimizada y reconstruida con Flutter y motor nativo en Rust para comandos de voz y accesibilidad.
+*   **😈[DemoniTalk-Pro](https://github.com/Jaypsmall/DemoniTalk-Pro)**: Versión avanzada optimizada y reconstruida con Flutter y motor nativo en Rust para comandos de voz y accesibilidad.
    
 *   **<img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA128.png" height="20" alt="Lab" />[HexRootScan](https://github.com/Jaypsmall/HexRootScan)**: Herramienta potente de auditoría de redes y pruebas de penetración diseñada exclusivamente para dispositivos Android.
 
@@ -34,11 +34,11 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 *   **<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462" width="20" alt="HexColor">[HexColor](https://github.com/Jaypsmall/HexColor)**: Herramienta de paleta de colores optimizada para entornos Android con renderizado nativo.
 
-*   **[DemoniWifi](https://github.com/Jaypsmall/DemoniWifi)**: Herramienta de análisis, diagnóstico y auditoría de redes inalámbricas para Android.
+*   **📡[DemoniWifi](https://github.com/Jaypsmall/DemoniWifi)**: Herramienta de análisis, diagnóstico y auditoría de redes inalámbricas para Android.
 
 *   **🌡️[CpuTemp](https://github.com/Jaypsmall/CpuTemp)**: Utilidad de monitoreo del sistema en tiempo real para control de temperatura y frecuencias térmicas del procesador.
 
-*   **[Daltonic-Assist-Pro](https://github.com/Jaypsmall/Daltonic-Assist-Pro)**: Aplicación de accesibilidad visual diseñada para asistencia en tiempo real a usuarios con deficiencias en la percepción del color.
+*   **👁️[Daltonic-Assist-Pro](https://github.com/Jaypsmall/Daltonic-Assist-Pro)**: Aplicación de accesibilidad visual diseñada para asistencia en tiempo real a usuarios con deficiencias en la percepción del color.
    
 
 
