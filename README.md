@@ -36,7 +36,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 *   **[DemoniWifi](https://github.com/Jaypsmall/DemoniWifi)**: Herramienta de análisis, diagnóstico y auditoría de redes inalámbricas para Android.
 
-*   **[CpuTemp](https://github.com/Jaypsmall/CpuTemp)**: Utilidad de monitoreo del sistema en tiempo real para control de temperatura y frecuencias térmicas del procesador.
+*   **🌡️[CpuTemp](https://github.com/Jaypsmall/CpuTemp)**: Utilidad de monitoreo del sistema en tiempo real para control de temperatura y frecuencias térmicas del procesador.
 
 *   **[Daltonic-Assist-Pro](https://github.com/Jaypsmall/Daltonic-Assist-Pro)**: Aplicación de accesibilidad visual diseñada para asistencia en tiempo real a usuarios con deficiencias en la percepción del color.
    
