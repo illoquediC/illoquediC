@@ -85,7 +85,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 </td>
 <td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
 <a href="https://github.com/Jaypsmall/CpuTemp">
-<img src="https://github.com/user-attachments/assets/bcc27085-68f8-4ca7-a8be-6dd9f012b0d2" width="80" alt="CpuTemp">
+<img src="https://github.com/user-attachments/assets/3d4b00ec-7ff6-4374-bf37-321e7f649831" width="80" alt="CpuTemp">
 </a>
 </td>
 <td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
