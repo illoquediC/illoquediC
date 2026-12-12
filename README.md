@@ -28,13 +28,13 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 *   **😈[DemoniTalk-Pro](https://github.com/Jaypsmall/DemoniTalk-Pro)**: Versión avanzada optimizada y reconstruida con Flutter y motor nativo en Rust para comandos de voz y accesibilidad.
    
-*   **<img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA128.png" height="20" alt="Lab" />[HexRootScan](https://github.com/Jaypsmall/HexRootScan)**: Herramienta potente de auditoría de redes y pruebas de penetración diseñada exclusivamente para dispositivos Android.
+*   **<img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA128.png" height="30" alt="Lab" />[HexRootScan](https://github.com/Jaypsmall/HexRootScan)**: Herramienta potente de auditoría de redes y pruebas de penetración diseñada exclusivamente para dispositivos Android.
 
 *   **<img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR128.png" height="30" alt="Lab" />[HexRootFuzz](https://github.com/Jaypsmall/HexRootFuzz)**: Módulo de fuzzing y pruebas de estrés para análisis de seguridad y vulnerabilidades en entornos Android.
 
 *   **<img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" width="30" alt="HexColorPro">[HexColor-Pro](https://github.com/Jaypsmall/HexColor-Pro)**: Aplicación multiplataforma profesional con paleta de colores para desarrolladores y diseñadores (captura de cámara, armonías e HSL).
 
-*   **<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462" width="20" alt="HexColor">[HexColor](https://github.com/Jaypsmall/HexColor)**: Herramienta de paleta de colores optimizada para entornos Android con renderizado nativo.
+*   **<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462" width="30" alt="HexColor">[HexColor](https://github.com/Jaypsmall/HexColor)**: Herramienta de paleta de colores optimizada para entornos Android con renderizado nativo.
 
 *   **📡[DemoniWifi](https://github.com/Jaypsmall/DemoniWifi)**: Herramienta de análisis, diagnóstico y auditoría de redes inalámbricas para Android.
 
