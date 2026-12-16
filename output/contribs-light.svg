@@ -439,7 +439,6 @@
 <polygon points="670.94,242.78 682.22,246.88 670.94,250.99 659.66,246.88" fill="#9be9a8"/>
 <polygon points="659.66,257.88 659.66,246.88 670.94,250.99 670.94,261.99" fill="#88cd93"/>
 <polygon points="670.94,261.99 670.94,250.99 682.22,246.88 682.22,257.88" fill="#72ac7c"/>
-<polygon points="657.78,258.57 669.06,262.67 657.78,266.78 646.51,262.67" fill="#ebedf0"/>
 <polygon points="552.54,245.57 563.82,249.67 552.54,253.78 541.26,249.67" fill="#9be9a8"/>
 <polygon points="541.26,262.67 541.26,249.67 552.54,253.78 552.54,266.78" fill="#88cd93"/>
 <polygon points="552.54,266.78 552.54,253.78 563.82,249.67 563.82,262.67" fill="#72ac7c"/>
@@ -452,6 +451,10 @@
 <polygon points="631.47,242.57 642.75,246.67 631.47,250.78 620.20,246.67" fill="#9be9a8"/>
 <polygon points="620.20,262.67 620.20,246.67 631.47,250.78 631.47,266.78" fill="#88cd93"/>
 <polygon points="631.47,266.78 631.47,250.78 642.75,246.67 642.75,262.67" fill="#72ac7c"/>
+<polygon points="657.78,245.57 669.06,249.67 657.78,253.78 646.51,249.67" fill="#9be9a8"/>
+<polygon points="646.51,262.67 646.51,249.67 657.78,253.78 657.78,266.78" fill="#88cd93"/>
+<polygon points="657.78,266.78 657.78,253.78 669.06,249.67 669.06,262.67" fill="#72ac7c"/>
+<polygon points="644.63,263.36 655.91,267.46 644.63,271.56 633.35,267.46" fill="#ebedf0"/>
 <polygon points="592.01,252.36 603.28,256.46 592.01,260.56 580.73,256.46" fill="#9be9a8"/>
 <polygon points="580.73,267.46 580.73,256.46 592.01,260.56 592.01,271.56" fill="#88cd93"/>
 <polygon points="592.01,271.56 592.01,260.56 603.28,256.46 603.28,267.46" fill="#72ac7c"/>
@@ -470,13 +473,13 @@
 <polygon points="592.01,259.93 603.28,264.04 592.01,268.14 580.73,264.04" fill="#9be9a8"/>
 <polygon points="580.73,277.04 580.73,264.04 592.01,268.14 592.01,281.14" fill="#88cd93"/>
 <polygon points="592.01,281.14 592.01,268.14 603.28,264.04 603.28,277.04" fill="#72ac7c"/>
-<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#216e39">258</text>
+<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#216e39">261</text>
 <text x="697.25" y="26.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10" fill="#59636e" letter-spacing="0.8">TOTAL CONTRIBUTIONS</text>
 <rect x="-92.09" y="186.45" width="12" height="52.85" rx="1" fill="#40c463"/>
 <text x="-86.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">S</text>
 <rect x="-76.09" y="199.08" width="12" height="40.21" rx="1" fill="#40c463"/>
 <text x="-70.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">M</text>
-<rect x="-60.09" y="212.87" width="12" height="26.43" rx="1" fill="#40c463"/>
+<rect x="-60.09" y="209.42" width="12" height="29.87" rx="1" fill="#40c463"/>
 <text x="-54.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">T</text>
 <rect x="-44.09" y="200.23" width="12" height="39.06" rx="1" fill="#40c463"/>
 <text x="-38.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">W</text>
