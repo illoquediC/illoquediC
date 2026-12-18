@@ -167,11 +167,13 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
       <sub>Android security scanning and research tools.</sub>
       <br/>
       <a href="https://jaypsmall.github.io/HexRootScan/"><b>OPEN PROJECT ↗</b></a>
-    </td>
-  </tr>
-  </table> 
-    <tr>
-    <td align="center" width="100%">
+     </td>
+   </tr>
+ </table> 
+
+<tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://jaypsmall.github.io/HexRootFuzz/">
         <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootFuzz/master/docs/assets/HexRootFuzz.jpg" alt="HexRootFuzz" width="100%" />
       </a>
