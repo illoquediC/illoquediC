@@ -150,6 +150,43 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 ---
 
+
+## 02 // SUITE · HEXROOT
+
+<p>Android Security &amp; Research Tools</p>
+
+<tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jaypsmall.github.io/HexRootScan/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootScan/master-suite/docs/asset/HexRootScan.jpg" alt="HexRootScan" width="100%" />
+      </a>
+      <br/>
+      <sub><b>01 · HEXROOTSCAN</b></sub>
+      <br />
+      <sub>Android security scanning and research tools.</sub>
+      <br/>
+      <a href="https://jaypsmall.github.io/HexRootScan/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+  </tr>
+  </table> 
+    <tr>
+    <td align="center" width="100%">
+      <a href="https://jaypsmall.github.io/HexRootFuzz/">
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootFuzz/master/docs/assets/HexRootFuzz.jpg" alt="HexRootFuzz" width="100%" />
+      </a>
+      <br/>
+      <sub><b>02 · HEXROOTFUZZ</b></sub>
+      <br/>
+      <sub>Android fuzzing, worklist and testing tools.</sub>
+      <br/>
+      <a href="https://jaypsmall.github.io/HexRootFuzz/"><b>OPEN PROJECT ↗</b></a>
+    </td>
+  </tr>
+</table> 
+
+---
+
 # 📊 Estadísticas de GitHub
 
 <div width="100%" align="center">
