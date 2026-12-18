@@ -45,107 +45,190 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 
 
+<!-- ===================================================== -->
+<!--                    APP SHOWCASE                        -->
+<!-- ===================================================== -->
+
+
+<!-- ===================================================== -->
+<!--                     DARK TOOLS                         -->
+<!-- ===================================================== -->
+
+# 😈 Dark Tools 😈 
+
 <td width="100%" valign="top" align="center">
-<h2>😈 Dark Tools 😈</h2>
-<b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
-<br><br>
-<table align="center" cellspacing="4" cellpadding="0">
+ 
+### <b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
+
+<br>
+
+<table align="center" width="100%" cellspacing="1" cellpadding="0">
+
 <tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniTalk">
-<img src="https://github.com/Jaypsmall/DemoniTalk-Pro/blob/0daaef85f6f85f04af5b7b0b21ef008ead1f4622/assets/icon/BackgroundEraser_20261125_161213932.png" width="80" alt="DemoniTalk">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniWifi">
-<img src="https://github.com/Jaypsmall/DemoniWifi/blob/5df619791a180fe461511613aae71aea05e7ac86/assets/icon_demoniwifi.png" width="80" alt="DemoniWifi">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniDraw">
-<img src="https://github.com/user-attachments/assets/9f968006-ca8a-4b38-a14c-6e0f83648873" width="80" alt="DemoniDraw">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Dimetu">
-<img src="https://github.com/user-attachments/assets/5e21897e-a29b-4009-a95e-535245b3765f" width="80" alt="Dimetu">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexRootFuzz">
-<img src="https://github.com/user-attachments/assets/681bfd3f-f3a9-484b-8706-bdff99c42ca8" width="80" alt="HexRootFuzz">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexRootScan">
-<img src="https://github.com/user-attachments/assets/8394a0b6-b2cf-4004-a618-5dc9c68616a0" width="80" alt="HexRootScan">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid:#6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/CpuTemp">
-<img src="https://github.com/user-attachments/assets/3d4b00ec-7ff6-4374-bf37-321e7f649831" width="80" alt="CpuTemp">
+<img src="https://github.com/user-attachments/assets/3d4b00ec-7ff6-4374-bf37-321e7f649831"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/ProVoiceChanger">
-<img src="https://github.com/user-attachments/assets/c61b7d28-b62e-4a05-9dc7-06ae67ff053a" width="80" alt="ProVoiceChanger">
+<img src="https://github.com/user-attachments/assets/c61b7d28-b62e-4a05-9dc7-06ae67ff053a"
+     width="120">
 </a>
 </td>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://github.com/Jaypsmall/DemoniDraw">
+<img src="https://github.com/Jaypsmall/DemoniDraw/blob/2c1faeae33cdc6f58fd3192cc8ab75a093bc5b39/docs/assets/icon_demonidraw.png"
+     width="120">
+</a>
+</td>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://github.com/Jaypsmall/Dimetu">
+<img src="https://github.com/user-attachments/assets/5e21897e-a29b-4009-a95e-535245b3765f"
+     width="120">
+</a>
+</td>
+
 </tr>
+
+<tr>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexRootFuzz">
+<img src="https://github.com/user-attachments/assets/681bfd3f-f3a9-484b-8706-bdff99c42ca8"
+     width="120">
+</a>
+</td>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexRootScan">
+<img src="https://github.com/user-attachments/assets/8394a0b6-b2cf-4004-a618-5dc9c68616a0"
+     width="120">
+</a>
+</td>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/DemoniTalk-Pro">
+<img src="https://github.com/Jaypsmall/DemoniTalk-Pro/blob/0daaef85f6f85f04af5b7b0b21ef008ead1f4622/assets/icon/BackgroundEraser_20261125_161213932.png"
+     width="120">
+</a>
+</td>
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/DemoniWifi">
+<img src="https://github.com/Jaypsmall/DemoniWifi/blob/5df619791a180fe461511613aae71aea05e7ac86/assets/icon_demoniwifi.png"
+     width="120">
+</a>
+</td>
+
+</tr>
+
 </table>
 
-  
+</td>
+
+<!-- ====================================================== -->
+<!--                    APP SHOWCASE                        -->
+<!-- ====================================================== -->
+
+<!-- ====================================================== -->
+<!--                    GENERAL APPS                        -->
+<!-- ====================================================== -->
+
+# 📱 General Apps 📱
+
 <td width="100%" valign="top" align="center">
-<h2>📱 General Apps 📱</h2>
-<b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
-<br><br>
-<table align="center" cellspacing="4" cellpadding="0">
+
+### <b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
+
+<br>
+
+<table align="center" cellspacing="1" cellpadding="0">
+
 <tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexColor">
-<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462" width="80" alt="HexColor">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexColor">
+<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/HexCollagePro">
-<img src="https://github.com/user-attachments/assets/554fd31f-b793-427f-91e3-25f299ff0e24" width="80" alt="HexCollage">
+<img src="https://github.com/user-attachments/assets/554fd31f-b793-427f-91e3-25f299ff0e24"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/CyberVarilla">
-<img src="https://github.com/user-attachments/assets/4cc7e435-f27e-4a75-b926-af307f279453" width="80" alt="CyberVarilla">
+<img src="https://github.com/user-attachments/assets/4cc7e435-f27e-4a75-b926-af307f279453"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Daltonic-Assist-Pro">
-<img src="https://github.com/user-attachments/assets/250cd394-dc8a-4822-a81d-de03199ba262" width="80" alt="Daltonic-Assist-Pro">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/Daltonic-Assist-Pro">
+<img src="https://github.com/user-attachments/assets/250cd394-dc8a-4822-a81d-de03199ba262"
+     width="120">
 </a>
 </td>
+
 </tr>
+
 <tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/3Dscience">
-<img src="https://github.com/user-attachments/assets/a69b71ca-a59e-4f2c-a6a2-0061d5730e13" width="80" alt="3Dscience">
+<img src="https://github.com/user-attachments/assets/a69b71ca-a59e-4f2c-a6a2-0061d5730e13"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/Sniper">
-<img src="https://github.com/user-attachments/assets/850398c4-8f5c-468f-9def-4ae00152a953" width="80" alt="Sniper">
+<img src="https://github.com/user-attachments/assets/850398c4-8f5c-468f-9def-4ae00152a953"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Resonantia">
-<img src="https://github.com/user-attachments/assets/713df46d-e48d-431e-b4d5-3bce9cbd1583" width="80" alt="Resonantia">
+
+<td align="center"
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/Resonantia">
+<img src="https://github.com/user-attachments/assets/713df46d-e48d-431e-b4d5-3bce9cbd1583"
+     width="120">
 </a>
 </td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexColor-Pro">
-<img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" width="80" alt="HexColorPro">
-</a>
+
+<td align="center" 
+    style="border:1px solid #FFD600; background-color:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexColor-Pro">
+<img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" 
+    width="120">
 </td>
+
 </tr>
+
 </table>
 
 ---
