@@ -159,7 +159,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
   <tr>
     <td align="center" width="100%">
       <a href="https://jaypsmall.github.io/HexRootScan/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootScan/master-suite/docs/asset/HexRootScan1.jpg" alt="HexRootScan" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootScan/master-suite/docs/asset/HexRootScan.jpg" alt="HexRootScan" width="100%" />
       </a>
       <br/>
       <sub><b>01 · HEXROOTSCAN</b></sub>
@@ -173,7 +173,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
     <tr>
     <td align="center" width="100%">
       <a href="https://jaypsmall.github.io/HexRootFuzz/">
-        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootFuzz/master/docs/assets/HexRootFuzz.jpg" alt="HexRootFuzz" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jaypsmall/HexRootFuzz/master/docs/assets/HexRootFuzz1.jpg" alt="HexRootFuzz" width="100%" />
       </a>
       <br/>
       <sub><b>02 · HEXROOTFUZZ</b></sub>
