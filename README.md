@@ -45,7 +45,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 
 
 
-<td width="50%" valign="top" align="center">
+<td width="100%" valign="top" align="center">
 <h2>😈 Dark Tools 😈</h2>
 <b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
 <br><br>
@@ -97,7 +97,7 @@ Soy un apasionado del desarrollo de software, la ingeniería inversa y la seguri
 </table>
 
   
-<td width="50%" valign="top" align="center">
+<td width="100%" valign="top" align="center">
 <h2>📱 General Apps 📱</h2>
 <b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
 <br><br>
